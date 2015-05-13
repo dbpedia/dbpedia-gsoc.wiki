@@ -1,5 +1,5 @@
 ## Introduction
-This wiki page contains the updates relevant to the project developed by Pablo Estrada, along with [Ruben Verborgh](https://github.com/RubenVerborgh) and [Dimitris Kontokostas](https://github.com/jimkont) for the Google Summer of Code 2015. The project aims to provide the [Linked Data Fragments Server](https://github.com/LinkedDataFragments/Server.js)(LDFS), developed by Ruben, with live updates just like the Live DBPedia.
+This wiki page contains the updates relevant to the project developed by [Pablo Estrada](https://github.com/pabloem), along with mentors [Ruben Verborgh](https://github.com/RubenVerborgh) and [Dimitris Kontokostas](https://github.com/jimkont) for the Google Summer of Code 2015. The project aims to provide the [Linked Data Fragments Server](https://github.com/LinkedDataFragments/Server.js)(LDFS), developed by Ruben, with live updates just like the Live DBPedia.
 
 This page is written from the perspective of Pablo. : )
 
