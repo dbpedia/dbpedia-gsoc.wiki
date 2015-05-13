@@ -7,8 +7,9 @@ This page is written from the perspective of Pablo. : )
 This section presents an outline of the weekly progress in the project.
 #### May 7 to 14, 2015
 On May 7 we had the first Hangouts call. We contemplated the two possibilities for the direction of the project:
-1. Work on the high level, adding a mechanism to the LDFS to regenerate its underlying data file repeatedly upon the arrival of updates.
-2. Work on the low level, modifying the HDT interface to accept append, remove, and update of triples. This option seems like the more elegant one, but it also seems very challenging, and , potentially, unfeasible.
+* Work on the high level, adding a mechanism to the LDFS to regenerate its underlying data file repeatedly upon the arrival of updates.
+
+* Work on the low level, modifying the HDT interface to accept append, remove, and update of triples. This option seems like the more elegant one, but it also seems very challenging, and , potentially, unfeasible.
 
 Since my knowledge about HDT is still insufficient, this week was allocated to do research regarding how feasible it is to implement the extension of HDT. I've been studying the code of Ruben's [HDT-Node](https://github.com/RubenVerborgh/HDT-Node) [1] interface between Node.js and the original [hdt-cpp](https://github.com/rdfhdt/hdt-cpp) [2] C++ implementation; as well as [a specification of HDT](http://www.w3.org/Submission/2011/SUBM-HDT-20110330/) [3]. I have found the main interfaces in both code bases (HDT-Node and hdt-cpp), and roughly understood the structure of an HDT file. Current issues/challenges are:
 * HDT has different ways of being stored in disk (see sections 3.3, 3.4, 3.4.1, 3.4.2, 3.4.3 in [3]). Adding Append/Remove/Update methods would require them to be implemented once for each different storage option (or we'd have to restrict the kind of files that we can work with).
