@@ -17,3 +17,18 @@ Since my knowledge about HDT is still insufficient, this week was allocated to d
 
 ##### Conclusion
 I don't feel like I'm prepared to make a decision over options 1 or 2 yet. On the other hand, I feel I'm ready to work on obtaining updates from the extraction framework. I'll work with Dimitris on this, while still researching HDT on the side.
+
+#### May 14 to 21, 2015
+This week I decided to focus on retrieving the changesets for the DBPedia live; until we have enough knowledge about HDT to determine how we'll work in that side of the project. Regarding the retrieval of changesets, the following decisions are on the table:
+* To interface the dbpedia-live-mirror Java implementation or to make an implementation of it on Node.js
+    * On this, I am inclined to do a Node.js implementation, as it seems that the reuse of the Java code won't gain us much - implementing the retrieval of changesets seems simple enough to be done in Node.js.
+
+For a Node.js implementation of the 'changeset retrieval' functionality, then, the classes that I propose to implement are the following:
+
+![UML diagram of classes to implement.](http://i.imgur.com/qee25U6.png)
+
+The HdtLiveDatasource is the class that interfaces with the LDF server.
+The UpdatePollingAgent is in charge of managing all polling-related functionality: Spawning the polling task, as well as controlling the frequency of polling.
+The ChangesetManager is the class that is in charge of downloading, and administering the data of the changesets.
+
+Regarding the 'storage' functionality, we might need other classes for that, but I'll consider that later on.
