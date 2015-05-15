@@ -23,7 +23,7 @@ This week I decided to focus on retrieving the changesets for the DBPedia live; 
 * To interface the dbpedia-live-mirror Java implementation or to make an implementation of it on Node.js
     * On this, I am inclined to do a Node.js implementation, as it seems that the reuse of the Java code won't gain us much - implementing the retrieval of changesets seems simple enough to be done in Node.js.
 
-For a Node.js implementation of the 'changeset retrieval' functionality, then, the classes that I propose to implement are the following:
+For a Node.js implementation of the 'changeset retrieval' functionality, then, a very rough diagram of the classes that I propose to implement is:
 
 ![UML diagram of classes to implement.](http://i.imgur.com/qee25U6.png)
 
