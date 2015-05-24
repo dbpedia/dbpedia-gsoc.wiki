@@ -3,6 +3,8 @@ This wiki page contains the updates relevant to the project developed by [Pablo 
 
 This page is written from the perspective of Pablo. : )
 
+I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and changes to the Server.js code will be available there.
+
 ## Progress
 This section presents an outline of the weekly progress in the project.
 
