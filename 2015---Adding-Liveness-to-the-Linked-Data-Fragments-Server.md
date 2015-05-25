@@ -8,6 +8,12 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 ## Progress
 This section presents an outline of the weekly progress in the project.
 
+#### May 22 to 29, 2015
+##### Outline and thoughts
+The current progress is:
+* ChangesetManager, ChangesetCounter and Changeset functionality for retrieval of changesets is almost complete. They download changesets from the live dbpedia, and decompress them.
+* The interface between the PollingAgent and the ChangesetManager is not ready yet. I'll work on that.
+* I'll also work on using the RDF package within the ChangesetManager.
 #### May 14 to 21, 2015
 ##### Outline and thoughts
 This week I decided to focus on retrieving the changesets for the DBPedia live; until we have enough knowledge about HDT to determine how we'll work in that side of the project. Regarding the retrieval of changesets, the following decisions are on the table:
