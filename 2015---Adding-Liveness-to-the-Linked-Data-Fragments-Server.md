@@ -9,11 +9,21 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 This section presents an outline of the weekly progress in the project.
 
 #### May 22 to 29, 2015
-##### Outline and thoughts
-The current progress is:
-* ChangesetManager, ChangesetCounter and Changeset functionality for retrieval of changesets is almost complete. They download changesets from the live dbpedia, and decompress them.
-* The interface between the PollingAgent and the ChangesetManager is not ready yet. I'll work on that.
-* I'll also work on using the RDF package within the ChangesetManager.
+##### Results and conclusions
+The section of the project concerned with downloading the most recent changesets from the live DBpedia, and preparing them to be committed to the datastore is almost complete. This section is inspired by Dimitris' [https://github.com/dbpedia/dbpedia-live-mirror/](Dbpedia Live Mirror) (DLM); but it works differently.
+The classes that I have implemented, along with their 'maturity' until now are:
+* `ChangesetManager` **[Almost consistent]** - This is the main class managing the retrieval of changesets and committing to the datasource. The function to trigger a cycle of downloading changesets and adding them to the datasource is `ChangesetManager.checkForChangesets`, which calls, in order, `ChangesetManager.retrieveChangesetList`, `ChangesetManager.downloadChangesets`, and `ChangesetManager.applyAndCleanup`. The downloading and parsing of changeset lists, and changeset files is asynchronous. 
+* `ChangesetCounter` **[Consistent]** - This class is similar to the DLM's ChangesetCounter class. It keeps track of the structure of the live dbpedia changeset database, and generates paths to query it. It also helps compare if changesets are equal or smaller than each other.
+* `Changeset` **[Almost consistent]** - This class is a really small one. Its mission is just to download, decompress, and parse the contents of a changeset file, store them, as well as the operation to run for these ('added' or 'removed'), and the url that Changeset belongs to.
+* `PollingAgent` **[Immature]**- This class is in charge of controlling how often the ChangesetManager class should attempt to query the live dbpedia changeset database. This class is in an early stage, bit it might not have much more work remaining.
+
+###### Questions and issues
+* I am not experienced with software practices in Node.js. I have been adding code to the lib/changesets/ folder, but I'd like your feedback on how to organize this.
+* I'm using Ruben's N3 module to work with RDF files. I have an N3.Parser parsing a string from memory. How can I run this synchronously? (See [Changeset.js:23](https://github.com/pabloem/Server.js/blob/master/lib/changesets/Changeset.js#L23))
+* I am not entirely confident of the interface for ChangesetManager. Any feedback on it would be helpful.
+* I need to improve documentation in the code : )
+* Considering the move forward, I was thinking we could design an interface called `LiveDatasource` that defines a couple more methods to add/remove data, so that anyone can implement their own Live Datasource.
+
 #### May 14 to 21, 2015
 ##### Outline and thoughts
 This week I decided to focus on retrieving the changesets for the DBPedia live; until we have enough knowledge about HDT to determine how we'll work in that side of the project. Regarding the retrieval of changesets, the following decisions are on the table:
