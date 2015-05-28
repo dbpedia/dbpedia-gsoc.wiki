@@ -18,7 +18,7 @@ The classes that I have implemented, along with their 'maturity' until now are:
 * `PollingAgent` **[Immature]**- This class is in charge of controlling how often the ChangesetManager class should attempt to query the live dbpedia changeset database. This class is in an early stage, bit it might not have much more work remaining.
 
 ###### Questions and issues
-* I am not experienced with software practices in Node.js. I have been adding code to the lib/changesets/ folder, but I'd like your feedback on how to organize this.
+* I am not experienced with software practices in Node.js. I have been adding code to the `lib/changesets/` folder, but I'd like your feedback on how to organize this.
 * I'm using Ruben's N3 module to work with RDF files. I have an N3.Parser parsing a string from memory. How can I run this synchronously? (See [Changeset.js:23](https://github.com/pabloem/Server.js/blob/master/lib/changesets/Changeset.js#L23))
 * I am not entirely confident of the interface for ChangesetManager. Any feedback on it would be helpful.
 * I need to improve documentation in the code : )
