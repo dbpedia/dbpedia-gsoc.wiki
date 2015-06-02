@@ -9,3 +9,11 @@ The collection is called **dbplCache** and was created using the following comma
 
 MongoDB gives the option to configure the collection with some options, as documented [here](http://docs.mongodb.org/manual/reference/method/db.createCollection/), but I choose to use the default values.
 
+# Week 2
+
+I had the option to choose which driver I would use to connect to the MongoDB server, Java or Scala. This will impact on everything I'll do in the next weeks. I chose Java since its the language in which I'm most familiarized  and have the most practice.
+
+I had the concern of *how will I (and MongoDB) deal with multi-threading access to the database?*. In my research I found that a MongoClient instance actually represents a pool of connections to the database so I will only need one instance of class MongoClient even with multiple threads.
+
+
+[Quick Tour](http://mongodb.github.io/mongo-java-driver/3.0/driver/getting-started/quick-tour/) of the MongoDB Java driver.
