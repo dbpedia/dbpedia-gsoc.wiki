@@ -5,8 +5,38 @@ This page is written from the perspective of Pablo. : )
 
 I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and changes to the Server.js code will be available there.
 
+### Status of the classes
+* `ChangesetCounter` [**Consistent**]
+* `Changeset` [**Consistent**]
+* `OperationList` [**Consistent**]
+* `ChangesetManager` [**Almost consistent**]
+* `PollingAgent` [**Not ready**]
+
 ## Progress
 This section presents an outline of the weekly progress in the project.
+
+#### May 29 to June 4, 2015
+This week, I focused on preparing a demo to show the progress of the project. While preparing it, I had to make a few changes. Here are the changes that were necessary:
+##### Move and rename `changesets` directory into `datasources/live`
+I made this decision under the design principle of avoiding triangular dependencies between directories. The 'liveness' will be masked behind the `Datasource` abstraction.
+##### Asynchronous computation of list of operations
+Another problem arose in the section of the code that takes a list of changesets, and reduces them into a list of triples to add or remove. This section is very expensive computationally speaking; and it was a synchronous operation that could block the server for several minutes. 
+
+I considered using a synchronous task management library (like async); but I feel confident with the way `ChangesetManager` manages asynchronous tasks, and decided to just create a new class for the asynchronous task of calculating the set of operations. This is the [`OperationList`](https://github.com/pabloem/Server.js/blob/master/lib/datasources/live/OperationList.js) class.
+
+##### Instructions to run the demo
+The demo is better run in an interactive console
+
+    $> git clone https://github.com/pabloem/Server.js
+    $> cd Server.js/lib/datasources/live
+To run in interactive mode:
+
+    $> node
+    node> // Now paste here the content of livenessDemo.js
+Otherwise
+
+    $> node livenessDemo.js
+
 
 #### May 22 to 29, 2015
 ##### Results and conclusions
