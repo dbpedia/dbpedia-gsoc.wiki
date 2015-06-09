@@ -14,6 +14,27 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
+#### June 4 to June 11, 2015
+The following is a proposal of the list of settings to pass to the `LiveHdtDatasource` constructor.
+
+    { 
+        file: 'data/dbpedia.hdt', // As originally in the HdtDatasource class
+        pollingInterval: 60,
+        changesetThreshold: 500,
+        latestChangeset: '2014/06/30/16/000003',
+    
+    // The following are accepted, but not necessary, as they are not likely to
+    // be different from their default values
+        liveUpdatesUrl: 'http://live.dbpedia.org/changesets/',
+        changesetManager: 'ChangesetManager.js'
+    }
+* `pollingInterval`. Integer. Amount of minutes between each check for new updates.
+* `changesetThreshold`. Integer. Maximum number of changesets to apply to an HDT file. If we find more than these, we apply them in batches of `changesetThreshold` files.
+* `latestChangeset`. String. Latest changeset applied to the Hdt file. We'll start downloading from there. An issue is that we will have to write this to the file whenever we 
+* `liveUpdatesUrl`. String. Base URL for live updates. Defaults to `http://live.dbpedia.org/changesets/`
+* `changesetManager`. The class that implements the `ChangesetManager` functionality. It only needs implement the `checkForChangesets` function.
+
+Since we will want to update the `LiveHdtDatasource`'s settings dictionary, we might want to keep a separate settings file for it, apart from the LDF server's configuration file. Feedback on this?
 
 #### May 29 to June 4, 2015
 This week, I focused on preparing a demo to show the progress of the project. While preparing it, I had to make a few changes. Here are the changes that were necessary:
