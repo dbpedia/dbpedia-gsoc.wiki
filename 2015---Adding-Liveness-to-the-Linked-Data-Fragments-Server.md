@@ -7,10 +7,10 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 
 ### Status of the classes
 * `ChangesetCounter` [**Consistent**]
-* `Changeset` [**Consistent**]
+* `ChangesetDownloader` [**Consistent**]
 * `OperationList` [**Consistent**]
-* `ChangesetManager` [**Almost consistent**]
-* `PollingAgent` [**Not ready**]
+* `ChangesetManager` [**Consistent**]
+* `PollingAgent` [**Almost consistent**]
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
