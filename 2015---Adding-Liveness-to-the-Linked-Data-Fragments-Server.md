@@ -20,16 +20,18 @@ The following is a proposal of the list of settings to pass to the `LiveHdtDatas
     { 
         file: 'data/dbpedia.hdt', // As originally in the HdtDatasource class
         pollingInterval: 60,
-        changesetThreshold: 500,
+        maxChangeset: 500,
         latestChangeset: '2014/06/30/16/000003',
+        workspace: 'data/dbpedia/',
     
     // The following are accepted, but not necessary, as they are not likely to
     // be different from their default values
         liveUpdatesUrl: 'http://live.dbpedia.org/changesets/',
         changesetManager: 'ChangesetManager.js'
     }
+* `workspace`. String. A directory to which the `ChangesetManager` gets write access, to keep all necessary metadata.
 * `pollingInterval`. Integer. Amount of minutes between each check for new updates.
-* `changesetThreshold`. Integer. Maximum number of changesets to apply to an HDT file. If we find more than these, we apply them in batches of `changesetThreshold` files.
+* `maxChangeset`. Integer. Maximum number of changesets to apply to an HDT file. If we find more than these, we apply them in batches of `maxChangeset` files.
 * `latestChangeset`. String. Latest changeset applied to the Hdt file. We'll start downloading from there. An issue is that we will have to write this to the file whenever we 
 * `liveUpdatesUrl`. String. Base URL for live updates. Defaults to `http://live.dbpedia.org/changesets/`
 * `changesetManager`. The class that implements the `ChangesetManager` functionality. It only needs implement the `checkForChangesets` function.
