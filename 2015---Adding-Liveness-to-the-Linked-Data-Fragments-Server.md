@@ -14,6 +14,9 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
+#### June 12 to June 26, 2015
+During this time, I worked on finishing the addition of new changes to the underlying levelgraph databases. I also encountered some bugs, which I've solved. I am now coding tests to make sure these features work as expected.
+
 #### June 4 to June 11, 2015
 The following is a proposal of the list of settings to pass to the `LiveHdtDatasource` constructor.
 
