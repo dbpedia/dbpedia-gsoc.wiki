@@ -14,6 +14,9 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
+#### June 26 to July 3, 2015
+This week I've been working on the function to execute queries. It is pretty difficult, since we have paging.
+
 #### June 12 to June 26, 2015
 During this time, I worked on finishing the addition of new changes to the underlying levelgraph databases. I also encountered some bugs, which I've solved. I am now coding tests to make sure these features work as expected.
 
