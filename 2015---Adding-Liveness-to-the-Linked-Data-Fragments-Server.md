@@ -11,9 +11,42 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 * `OperationList` [**Consistent**]
 * `ChangesetManager` [**Consistent**]
 * `PollingAgent` [**Almost consistent**]
+* `OffsetCache` [** Consistent **]
+* `LiveHdtDatasource` [**Not ready yet**]
+
+### Lifecycle of the `LiveHdtDatasource`
+#### Applying changes
+    1- Receive set of removed and added triples
+    2- Remove all intersections between new added triples and previously removed triples
+    3- Remove all intersections between new removed triples and previously added triples
+    4- Now add all the 'added' triples to the 'added' dataset, and 'removed' triples to the 'removed' datastore
+    5- Add all the 'removed' triples to the Bloom Filter of removed triples, for quick lookup.
+#### Answering queries
+The algorithm that we use to query the dataset relies on smaller working parts, such as the `OffsetCache`, a Bloom filter, and the Levelgraph auxiliary datastores. Here's a small sketch of how it works:
+
+    ExecuteQuery(query,query.offset,query.limit)
+    1- Find in the OffsetCache the highest cached offset that is lower than query.offset
+    2- From the HDT File, obtain a large number of triples that match the query (**See Note 1**)
+    3- For each triple, look it up from the removed triples dataset
+       3.1 First look them up in the in-memory quick store (Bloom filter)
+       3.2 If not found in Bloom filter, do nothing more to this triple
+       3.3 - If it was found in the  Bloom filter (i.e. 'possibly in the dataset'), look it up in removed triples dataset
+       3.4 - If it is found, added to a 'removed triples N3.Store'
+    4- For each triple (cycle through them again)
+       4.1- If the triple is in the removed triples N3.Store, ignore it and go to the next
+       4.2- If we are within query.offset and query.offset+query.limit, serve the triple to the user
+       4.3- If we've served enough triples, go to step 6
+    5. If we have not served enough triples
+       5.1- If we have triples remaining in the HDT file, go back to step 2
+       5.2- If not, query the 'added' triples
+    6. Finish
+
+**Note 1** - The number of triples that we fetch, we take a probabilistic approach - to keep the
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
+#### July 3 to 10, 2015
+I have added the `OffsetCache` class, and testing. This is a small class that keeps a limited amount of in-memory structures to quickly compute the number of triples that have been removed in different offsets of the HDT file. This is important, because we use it to calculate the pages that we present to the user.
 #### June 26 to July 3, 2015
 This week I've been working on the function to execute queries. It is pretty difficult, since we have paging.
 
