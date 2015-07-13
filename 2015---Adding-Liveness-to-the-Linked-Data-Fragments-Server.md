@@ -11,7 +11,7 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 * `OperationList` [**Consistent**]
 * `ChangesetManager` [**Consistent**]
 * `PollingAgent` [**Almost consistent**]
-* `OffsetCache` [** Consistent **]
+* `OffsetCache` [**Consistent**]
 * `LiveHdtDatasource` [**Not ready yet**]
 
 ### Lifecycle of the `LiveHdtDatasource`
