@@ -41,10 +41,16 @@ The algorithm that we use to query the dataset relies on smaller working parts, 
        5.2- If not, query the 'added' triples
     6. Finish
 
-**Note 1** - The number of triples that we fetch, we take a probabilistic approach - to keep the
+**Note 1** - The number of triples that we fetch, we take a probabilistic approach - to keep the probability of re-query close to 1.
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
+#### July 11 to 17, 2015
+The querying algorithm is completely implemented. I spent a lot of time coding, debugging, testing and writing tests for this. I'm pretty comfortable with it by now.
+Now, the stuff that's left to add:
+* Utility to regenerate the HDT file
+* Glue it all together
+* Performance testing, and extensive testing
 #### July 3 to 10, 2015
 I have added the `OffsetCache` class, and testing. This is a small class that keeps a limited amount of in-memory structures to quickly compute the number of triples that have been removed in different offsets of the HDT file. This is important, because we use it to calculate the pages that we present to the user.
 #### June 26 to July 3, 2015
