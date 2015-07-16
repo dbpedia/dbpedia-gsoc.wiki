@@ -51,6 +51,7 @@ Now, the stuff that's left to add:
 * Utility to regenerate the HDT file
 * Glue it all together
 * Performance testing, and extensive testing
+
 #### July 3 to 10, 2015
 I have added the `OffsetCache` class, and testing. This is a small class that keeps a limited amount of in-memory structures to quickly compute the number of triples that have been removed in different offsets of the HDT file. This is important, because we use it to calculate the pages that we present to the user.
 #### June 26 to July 3, 2015
