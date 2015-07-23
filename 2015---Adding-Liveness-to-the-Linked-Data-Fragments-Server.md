@@ -12,7 +12,7 @@ I have [forked](https://github.com/pabloem/Server.js) the Server.js repo; and ch
 * `ChangesetManager` [**Consistent**]
 * `PollingAgent` [**Almost consistent**]
 * `OffsetCache` [**Consistent**]
-* `LiveHdtDatasource` [**Not ready yet**]
+* `LiveHdtDatasource` [**Consistent**]
 
 ### Lifecycle of the `LiveHdtDatasource`
 #### Applying changes
@@ -45,6 +45,11 @@ The algorithm that we use to query the dataset relies on smaller working parts, 
 
 ## Progress
 This section presents an outline of the weekly progress in the project.
+#### July 17 to 23, 2015
+This time I've spent writing the HDT consolidator (a program that merges all three databases together); and also doing 'integration' testing for all the components of the project. 
+
+The consolidator is not yet ready. Alsom the testing has exposed some bugs, and I'm addressing them little by little.
+
 #### July 11 to 17, 2015
 The querying algorithm is completely implemented. I spent a lot of time coding, debugging, testing and writing tests for this. I'm pretty comfortable with it by now.
 Now, the stuff that's left to add:
