@@ -42,7 +42,7 @@ Deadlines
 * __August 15__ : β-version final tests is completed.
 
 ## Weekly Updates
-This section will be updated weekly every Friday by 12:00 pm (CET).
+> This section will be updated weekly every Friday by 12:00 pm (CET).
 
 
    
