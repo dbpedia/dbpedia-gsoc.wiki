@@ -1,0 +1,48 @@
+# Gsoc 2016: DBpedia Lookup Improvement
+
+## Project Description:
+The DBpedia Lookup is a web service that allows users to obtain various DBpedia URIs for a given label (keywords/anchor texts). The service provides two different types of search APIs, namely
+
+1. Keyword Search:  It allows user to search DBpedia resources based on a string (contains one or more word(s)).
+
+1. Prefix Search:  This module targets to implement auto completion and is able to return resources based on a partial match from the input string.
+
+The lookup service currently returns the query results in XML (default) and JSON formats and works on English language. It is based on a Lucene Index providing a weighted label lookup, which combines string similarity with a relevance ranking in order to find the most relevant matches for a given label.
+
+## Goal
+The goal of this project is to develop a new search Module for RDF knowledge bases using Lucene Indexing. This Lookup module can be integrated with the Dbpedia and other RDF knowledge bases/projects requiring search.  
+
+## Task Plan 
+The whole task has been primarily divided into two phases. 
+
+__Phase 1- Develop the Lucene Index Creator__
+
+In this phase, we will develop a module that can generate the Lucene index for classes, instances and properties from SPARQL end point and RDF dumps. This module will also assign page ranks to each of the resource (classes, instances and properties).
+
+
+Deadlines
+   
+* __June 1__ : α- version of the module completed.
+
+* __June 8__ : Evaluation and Documentation of the module completed.
+
+* __June 15__ : α- version evaluation is completed.
+
+
+__Phase 2- Enhance Surface Forms with Corpus__
+
+In this phase, we improvise the surface forms by deriving the labels from the text of the corpus and incorporating it in the search module. This phase will also involve evaluation on different knowledge bases. 
+
+Deadlines
+   
+* __August 1__ : β-version of the module completed.
+
+* __August 8__ : Evaluation and Documentation of the module completed.
+
+* __August 15__ : β-version final tests is completed.
+
+## Weekly Updates
+This section will be updated weekly every Friday by 12:00 pm (CET).
+
+
+   
