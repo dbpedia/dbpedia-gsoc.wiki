@@ -42,7 +42,13 @@ Deadlines
 * __August 15__ : β-version final tests is completed.
 
 ## Weekly Updates
-> This section will be updated weekly every Friday by 12:00 pm (CET).
+> This section will be updated weekly every Friday by 12:00 pm (CET). 
+
+## Week 1: 10 May - 13 May, 2016
+1. Conducted an initial idea meeting with Axel and Tim. 
+1. Studied and Implemented Examples on Lucene Indexing.
+1. Had a close look at [Ginseng](http://ginseng.aksw.org/) and studied a sample indexing [code](https://www.pastery.net/cdbtdj/)
+1. Started looking into the papers by Dr Elena Simperl for label for resource as directed by Tim. 
 
 
    
