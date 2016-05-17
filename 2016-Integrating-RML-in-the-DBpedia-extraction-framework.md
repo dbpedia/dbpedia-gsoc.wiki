@@ -6,6 +6,7 @@ This project is about integrating RML in the Dbpedia extraction framework. Dbped
 
 ## Progress
 ### Week 1 (9/05-15/05)
+#### Activity this week
 * First meeting with mentors of GSoC
 * Planning progress for the coming two weeks
 * Thinking about the implementation for the first feature (loading RML documents and converting them) 
