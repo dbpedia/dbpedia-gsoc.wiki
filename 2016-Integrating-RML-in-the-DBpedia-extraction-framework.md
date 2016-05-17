@@ -13,6 +13,6 @@ This project is about integrating RML in the Dbpedia extraction framework. Dbped
 * Thinking about the implementation for the first feature (loading RML documents and converting them) 
 
 
-The first feature to implement is the loading of the RML documents and the conversion of it. The current mapping files are stored as an XML file, we want to add the feature of storing them as RML documents. There is an XML parser in the extraction framework (XMLSource singleton) that loads Wiki pages from an XML stream using the MediaWiki export format. I'll need to implement this feature too for RML as a first step. I'll be using the MappingDocHandler [1] to parse the documents.
+During the first phase of the project the first feature to implement is the loading of the RML documents and mapping them to the currently used data structure. The current mapping files are stored as an XML file, we want to add the feature of storing them as RML documents. There is an XML parser in the extraction framework (XMLSource singleton) that loads Wiki pages from an XML stream using the MediaWiki export format. I'll need to implement this feature too for RML as a first step. I'll be using the MappingDocHandler [1] to parse the RML documents.
 
 [1] https://github.com/RMLio/RML-MapDocHandler/tree/6b2845f3170662ee0b357f590361f5fd4723d79c
