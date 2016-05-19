@@ -55,7 +55,7 @@ Deadlines
 
 ## Week 2: 16 May - 20 May, 2016
 1. Read papers by Dr. Elena Simperl for label marking.
-1. Made a ToDo List in order to achieve my Phase 1 goal.
+1. Made a detailed ToDo List in order to achieve my Phase 1 goal.
 1. Tweaked and integrated the code for basic triple indexing into my module.  
 1. Studied SPARQL and implemented code for running basic SPQRQL queries using Jena API.
  
