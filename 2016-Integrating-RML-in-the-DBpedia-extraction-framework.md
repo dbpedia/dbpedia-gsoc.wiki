@@ -13,14 +13,14 @@ This project is about integrating RML in the Dbpedia extraction framework. Dbped
 * Thinking about the implementation for the first feature (loading RML documents and converting them) 
 
 
-During the first phase of the project the first feature to implement is the loading of the RML documents and mapping them to the currently used data structure. The current mapping files are stored as an XML file, we want to add the feature of storing them as RML documents. There is an XML parser in the extraction framework (XMLSource singleton) that loads Wiki pages from an XML stream using the MediaWiki export format. I'll need to implement this feature too for RML as a first step. I'll be using the MapDocHandler [1] to parse the RML documents. From this week on, I'll be having a meeting with my mentors every Wednesday to discuss the progress of this project.
+During the first phase of the project the first feature to implement is the loading of the RML documents and mapping them to the currently used data structure. The current mapping files are stored as an XML file, we want to add the feature of storing them as RML documents. There is an XML parser in the extraction framework (XMLSource singleton) that loads Wiki pages from an XML stream using the MediaWiki export format. I'll need to implement this feature too for RML as a first step. I'll be using the MapDocHandler[1] to parse the RML documents. From this week on, I'll be having a meeting with my mentors every Wednesday to discuss the progress of this project.
 
 #### Week 2 (19/05-25/05)
 
 * Second meeting with mentors of GSoC (18/05)
 * Start of the implementation of the first feature
 
-First week of implementation has passed and some progress has been made. Writing the RML parser has been done successfully (MapDocHandler [1] made this possible) and the conversion of the parsed data to the mapping data structures has been done partially. This is done by the RMLMappingsLoader, which is based on the original MappingsLoader. The RMLMappingsLoader generates the mapping data structures from the parsed data. Only the SimplePropertyMappings can be loaded at the moment because the given RML mappings do not support the other types yet (DateIntervalMappings, ...) . This will be supported in the coming weeks. The added features are also written in Scala (the RML parser is written in Java though, the MapDocHandler is a java library).
+First week of implementation has passed and some progress has been made. Writing the RML parser has been done successfully (MapDocHandler[1] made this possible) and the conversion of the parsed data to the mapping data structures has been done partially. This is done by the RMLMappingsLoader, which is based on the original MappingsLoader. The RMLMappingsLoader generates the mapping data structures from the parsed data. Only the SimplePropertyMappings can be loaded at the moment because the given RML mappings do not support the other types yet (DateIntervalMappings, ...) . This will be supported in the coming weeks. The added features are also written in Scala (the RML parser is written in Java though, the MapDocHandler[1] is a java library).
 
 
 [1] https://github.com/RMLio/RML-MapDocHandler/tree/6b2845f3170662ee0b357f590361f5fd4723d79c
