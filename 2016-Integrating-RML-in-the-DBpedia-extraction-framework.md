@@ -5,14 +5,22 @@ This is the progress report of the GSoC project (Integrating RML in the DBpedia 
 This project is about integrating RML in the Dbpedia extraction framework. Dbpedia is derived from Wikipedia infoboxes using the extraction framework and mappings defined using the wikitext syntax. A next step would be replacing the wikitext defined mappings with RML. To accomplish this, adjustments will have to be made to the extraction framework.
 
 ## Progress
-#### Week 1 (09/05-15/05)
+#### Week 1 (11/05-18/05)
 
-* First meeting with mentors of GSoC
+* First meeting with mentors of GSoC (11/05)
 * Planning progress for the coming two weeks
 * Looking deeper into the code of the extraction framework
 * Thinking about the implementation for the first feature (loading RML documents and converting them) 
 
 
-During the first phase of the project the first feature to implement is the loading of the RML documents and mapping them to the currently used data structure. The current mapping files are stored as an XML file, we want to add the feature of storing them as RML documents. There is an XML parser in the extraction framework (XMLSource singleton) that loads Wiki pages from an XML stream using the MediaWiki export format. I'll need to implement this feature too for RML as a first step. I'll be using the MappingDocHandler [1] to parse the RML documents.
+During the first phase of the project the first feature to implement is the loading of the RML documents and mapping them to the currently used data structure. The current mapping files are stored as an XML file, we want to add the feature of storing them as RML documents. There is an XML parser in the extraction framework (XMLSource singleton) that loads Wiki pages from an XML stream using the MediaWiki export format. I'll need to implement this feature too for RML as a first step. I'll be using the MapDocHandler [1] to parse the RML documents. From this week on, I'll be having a meeting with my mentors every Wednesday to discuss the progress of this project.
+
+#### Week 2 (19/05-25/05)
+
+* Second meeting with mentors of GSoC (18/05)
+* Start of the implementation of the first feature
+
+First week of implementation has passed and some progress has been made. Writing the RML parser has been done successfully (MapDocHandler [1] made this possible) and the conversion of the parsed data to the mapping data structures has been done partially. This is done by the RMLMappingsLoader, which is based on the original MappingsLoader. Only the SimplePropertyMappings can be loaded at the moment. The given RML mappings do not support the other types yet (DateIntervalMappings, ...) . This will be supported in the coming weeks.
+
 
 [1] https://github.com/RMLio/RML-MapDocHandler/tree/6b2845f3170662ee0b357f590361f5fd4723d79c
