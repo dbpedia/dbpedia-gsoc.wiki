@@ -1,5 +1,5 @@
 ## Introduction
-This is the progress report of the GSoC project[1] (Integrating RML in the DBpedia extraction framework), which will be developed by Wouter Maroy, along with mentors Anastasia Dimou, Dimitris Kontokostas and Alexandru Todor. 
+This is the progress report of the GSoC project (Integrating RML in the DBpedia extraction framework [1]), which will be developed by Wouter Maroy, along with mentors Anastasia Dimou, Dimitris Kontokostas and Alexandru Todor. 
 
 ## Abstract
 This project is about integrating RML in the Dbpedia extraction framework. Dbpedia is derived from Wikipedia infoboxes using the extraction framework and mappings defined using the wikitext syntax. A next step would be replacing the wikitext defined mappings with RML. To accomplish this, adjustments will have to be made to the extraction framework.
@@ -22,5 +22,5 @@ During the first phase of the project the first feature to implement is the load
 
 First week of implementation has passed and some progress has been made. Writing the RML parser has been done successfully (MapDocHandler[2] made this possible) and the conversion of the parsed data to the mapping data structures has been done partially. This is done by the RMLMappingsLoader, which is based on the original MappingsLoader. The RMLMappingsLoader generates the mapping data structures from the parsed data. Only the SimplePropertyMappings can be loaded at the moment because the given RML mappings do not support the other types yet (DateIntervalMappings, ...) . This will be supported in the coming weeks. The added features are also written in Scala (the RML parser is written in Java though, the MapDocHandler[2] is a java library).
 
-[1] https://summerofcode.withgoogle.com/projects/#6213126861094912
-[2] https://github.com/RMLio/RML-MapDocHandler/tree/6b2845f3170662ee0b357f590361f5fd4723d79c
+-[1] https://summerofcode.withgoogle.com/projects/#6213126861094912
+-[2] https://github.com/RMLio/RML-MapDocHandler/tree/6b2845f3170662ee0b357f590361f5fd4723d79c
