@@ -65,4 +65,12 @@ Deadlines
 1. Generated Lucene index over the classes.
 1. Tested the label search for the same. 
 1. I still have bugs implementing the same for Instances and properties. I intend to solve them over the next few days.
-   
+
+## Week 4: 29 May - 3 June, 2016
+1. Fixed bugs in implementing the index for Instances and properties. 
+1. Achieved my June 1 Deadline.
+1. Worked on extracting data from RDF Dump.
+1. Started looking into swagger for documentation of the tool.
+
+
+ 
