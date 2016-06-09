@@ -29,7 +29,7 @@ First week of implementation has passed and some progress has been made. Writing
 * RML mapping specifications defined
 * Discussed next steps 
 
-The RML mapping specifications were defined for most of the DBpedia mapping types by my mentor Anastasia Dimou. However, the current RML mappings that are present in the extraction framework are not updated with the newly defined specifications. This has to happen first before I can continue with aligning the RML mappings to the DBpedia mapping data structures. To do this, I'll need to update or replace the current code that generates the RML mappings from the DBpedia mappings. I'm going to design a system that makes use of the Apache Jena API.
+The RML mapping specifications were defined for most of the DBpedia mapping types by my mentor Anastasia Dimou. However, the current RML mappings that are present in the extraction framework are not updated with the newly defined specifications. This has to happen first before I can continue with aligning the RML mappings to the DBpedia mapping data structures. To do this, I'll need to update or replace the current code that generates the RML mappings from the DBpedia mappings. For this feature I'm going to make use of the Apache Jena API.
 
 [1] https://summerofcode.withgoogle.com/projects/#6213126861094912
 
