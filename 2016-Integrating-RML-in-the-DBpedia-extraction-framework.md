@@ -17,10 +17,19 @@ During the first phase of the project the first feature to implement is the load
 
 #### Week 2 (19/05-25/05)
 
-* Second meeting with mentors of GSoC (18/05)
+* Second meeting with mentors of GSoC 
 * Start of the implementation of the first feature
 
 First week of implementation has passed and some progress has been made. Writing the RML parser has been done successfully (MapDocHandler[2] made this possible) and the conversion of the parsed data to the mapping data structures has been done partially. This is done by the RMLMappingsLoader, which is based on the original MappingsLoader. The RMLMappingsLoader generates the mapping data structures from the parsed data. Only the SimplePropertyMappings can be loaded at the moment because the given RML mappings do not support the other types yet (DateIntervalMappings, ...) . This will be supported in the coming weeks. The added features are also written in Scala (the RML parser is a Java-to-Scala conversion though, since the MapDocHandler[2] is a Java library).
+
+### Week 3 & 4 (26/05-09/06)
+
+* Had two meetings with mentors of GSoC 
+* Study time for me (exams at my University)
+* RML mapping specifications defined
+* Discussed next steps 
+
+The RML mapping specifications were defined for most of the DBpedia mapping types by my mentor Anastasia Dimou. However, the current RML mappings that are present in the extraction framework are not updated with the newly defined specifications. This has to happen first before I can continue with aligning the RML mappings to the DBpedia mapping data structures. To do this, I'll need to update or replace the current code that generates the RML mappings from the DBpedia mappings. I'm going to design a system that makes use of the Apache Jena API.
 
 [1] https://summerofcode.withgoogle.com/projects/#6213126861094912
 
