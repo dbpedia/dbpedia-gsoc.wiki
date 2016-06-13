@@ -53,24 +53,28 @@ Deadlines
 1. Started looking into the papers by Dr Elena Simperl for label for resource as directed by Tim. 
 
 
-## Week 2: 15 May - 20 May, 2016
+## Week 2: 14 May - 20 May, 2016
 1. Read papers by Dr. Elena Simperl for label marking.
 1. Made a detailed ToDo List in order to achieve my Phase 1 goal.
 1. Tweaked and integrated the code for basic triple indexing into my module.  
 1. Studied SPARQL and implemented code for running basic SPARQL queries using Jena API.
  
-## Week 3: 22 May - 27 May, 2016
+## Week 3: 21 May - 27 May, 2016
 1. Successfully Implemented the input moodule to extract labels, pagerank and uri of classes, instances and properties.
 1. Replaced and discussed about the page rank attribute of properties.
 1. Generated Lucene index over the classes.
 1. Tested the label search for the same. 
 1. I still have bugs implementing the same for Instances and properties. I intend to solve them over the next few days.
 
-## Week 4: 29 May - 3 June, 2016
+## Week 4: 28 May - 3 June, 2016
 1. Fixed bugs in implementing the index for Instances and properties. 
 1. Achieved my June 1 Deadline.
 1. Worked on extracting data from RDF Dump.
 1. Started looking into swagger for documentation of the tool.
 
+## Week 5: 4 June -  10 June, 2016
+1. Implemented the Reading of RDF Dump
+1. Changes the interface to look like Google KG API
+1. Started documentation of tool using Swagger.
 
  
