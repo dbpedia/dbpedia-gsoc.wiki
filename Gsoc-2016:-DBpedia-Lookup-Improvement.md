@@ -43,6 +43,7 @@ Deadlines
 
 # Code Repository (In Progress) 
 [Autoindex](https://github.com/Kunal-Jha/autoindex.git)
+[DBpedia Improvements] (https://github.com/dbpedia/lookup/tree/V2_improvements)
 ## Weekly Updates
 > This section will be updated weekly every Friday by 12:00 pm (CET). 
 
