@@ -13,33 +13,28 @@ The lookup service currently returns the query results in XML (default) and JSON
 The goal of this project is to develop a new search Module for RDF knowledge bases using Lucene Indexing. This Lookup module can be integrated with the Dbpedia and other RDF knowledge bases/projects requiring search.  
 
 ## Task Plan 
-The whole task has been primarily divided into two phases. 
+### New Tool
+The whole task of creating the new search tool has been primarily divided into two phases. 
 
 __Phase 1- Develop the Lucene Index Creator__
 
 In this phase, we will develop a module that can generate the Lucene index for classes, instances and properties from SPARQL end point and RDF dumps. This module will also assign page ranks to each of the resource (classes, instances and properties).
 
 
-Deadlines
-   
-* __June 1__ : α- version of the module completed.
-
-* __June 8__ : Evaluation and Documentation of the module completed.
-
-* __June 15__ : α- version evaluation is completed.
-
-
 __Phase 2- Enhance Surface Forms with Corpus__
 
 In this phase, we improvise the surface forms by deriving the labels from the text of the corpus and incorporating it in the search module. This phase will also involve evaluation on different knowledge bases. 
 
-Deadlines
-   
-* __August 1__ : β-version of the module completed.
+### Lookup Code
+**TO BE DONE BEFORE MID TERM EVALUATION **
 
-* __August 8__ : Evaluation and Documentation of the module completed.
+In the existing lookup code we intend to implement the Google KG like interface first. The next task would be to implement the swagger documentation for the lookup code and generation of the static website.
 
-* __August 15__ : β-version final tests is completed.
+**TO BE DONE AFTER MID TERM EVALUATION**
+
+Implement the i18n for the lookup code.
+
+
 
 # Code Repository (In Progress) 
 [Autoindex](https://github.com/Kunal-Jha/autoindex.git)
