@@ -80,4 +80,15 @@ Deadlines
 1. Changes the interface to look like Google KG API
 1. Started documentation of tool using Swagger.
 
+## Week 6: 12 June -  17 June, 2016
+1. Set up the Lookup Code
+1. Filled my mid term evaluation for Dbpedia doc.
+1. Implemented the Google KG look alike interface for Lookup Code
+
+## Week 7: 19 June -  24 June, 2016
+1. Implemeted the swagger yaml file for the lookup code.
+1. Completed my mid-term Evaluation at GSOC website.
+1. Generated static html pages for the Github pages.
+1. Almost completed implementing auto deployment of gh-pages using Travis.
+1. Tried to implement auto generation of yaml files from code (Not required at the moment). Will require changing of server for the lookup.) 
  
