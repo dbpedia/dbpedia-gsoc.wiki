@@ -26,7 +26,8 @@ __Phase 2- Enhance Surface Forms with Corpus__
 In this phase, we improvise the surface forms by deriving the labels from the text of the corpus and incorporating it in the search module. This phase will also involve evaluation on different knowledge bases. 
 
 ### Lookup Code
-**TO BE DONE BEFORE MID TERM EVALUATION **
+
+**TO BE DONE BEFORE MID TERM EVALUATION**
 
 In the existing lookup code we intend to implement the Google KG like interface first. The next task would be to implement the swagger documentation for the lookup code and generation of the static website.
 
