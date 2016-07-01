@@ -88,7 +88,7 @@ Implement the i18n for the lookup code.
 1. Almost completed implementing auto deployment of gh-pages using Travis.
 1. Tried to implement auto generation of yaml files from code (Not required at the moment). Will require changing of server for the lookup.
 
-## Week 7: 25 June -  1 July, 2016
+## Week 8: 25 June -  1 July, 2016
 1. Successfully passed my GSOC midterm evaluation.
 1. Cleaned up the code.
 1. Started working on the i18n task.
