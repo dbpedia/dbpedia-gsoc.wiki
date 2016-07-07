@@ -38,6 +38,15 @@ The RML mapping specifications were defined for most of the DBpedia mapping type
 
 During this period I was mainly studying. Some translation work has been done, some classes were added to set up a little framework to create the RML Mappings (with the use of the Apache Jena API).
 
+### Week 5 (27/05 - 03/06)
+* Exams are over
+* Started working in the office with my mentor Anastasia
+* Defining the RML Mappings to support the important cases
+* Classes to generate the RML Mappings extended
+* Tested the extractors with the RML Simple Property Mappings (successful!)
+
+From now on, I'll be working in the office of Anastasia. We continued my translation work and added the needed classes to support this. However, the translation to RML went not as easy as I thought in the beginning. The DBpedia mappings are quite expressive and to support all the functionality we had to do some research on the extraction framework. This took more time than expected, because we wanted that the RML mappings do not only work for the first part of the project but also for the second part. We had to keep this in mind while we were creating the mappings. As a test for the first part, I checked if the extraction was possible with the RML mappings. The tests were successful so I can continue with working on the other mappings. 
+
 [1] https://summerofcode.withgoogle.com/projects/#6213126861094912
 
 [2] https://github.com/RMLio/RML-MapDocHandler/tree/6b2845f3170662ee0b357f590361f5fd4723d79c
