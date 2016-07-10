@@ -92,4 +92,7 @@ Implement the i18n for the lookup code.
 1. Successfully passed my GSOC midterm evaluation.
 1. Cleaned up the code.
 1. Started working on the i18n task.
- 
+
+## Week 9: 2 July -  10 July, 2016
+1. Completed the i18n Code
+1. Started working on wrapping the code in Docker to generate Indexes
