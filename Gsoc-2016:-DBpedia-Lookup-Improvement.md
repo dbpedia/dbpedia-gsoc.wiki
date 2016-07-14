@@ -96,3 +96,9 @@ Implement the i18n for the lookup code.
 ## Week 9: 2 July -  10 July, 2016
 1. Completed the i18n Code
 1. Started working on wrapping the code in Docker to generate Indexes
+
+## Week 10: 11 July -  16 July, 2016
+1. Put the whole dbpedia code in Docker for indexing
+1. Cleaned up auto index and fixed KG API look alike.
+1. Started implementing generic endpoints feature for auto index
+1. Ran the indexer on server and waiting for results.
