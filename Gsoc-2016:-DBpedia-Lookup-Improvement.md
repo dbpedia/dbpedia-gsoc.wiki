@@ -10,7 +10,17 @@ The DBpedia Lookup is a web service that allows users to obtain various DBpedia 
 The lookup service currently returns the query results in XML (default) and JSON formats and works on English language. It is based on a Lucene Index providing a weighted label lookup, which combines string similarity with a relevance ranking in order to find the most relevant matches for a given label.
 
 ## Goal
-The goal of this project is to develop a new search Module for RDF knowledge bases using Lucene Indexing. This Lookup module can be integrated with the Dbpedia and other RDF knowledge bases/projects requiring search.  
+### New Tool
+The goal of this project is to develop a new search Module for RDF knowledge bases using Lucene Indexing. This Lookup module can be integrated with the Dbpedia and other RDF knowledge bases/projects requiring search. 
+
+### Existing Lookup 
+* **JSON-LD output** - As mentioned, currently the DBpedia lookup returns the output in XML (default) and JSON (by passing an argument). The first task is to add an additional output format, namely JSON-LD, that is a serialisation format for RDF graphs. The JSON-LD module would be independent of the XML output module. The XML is required as a separate module for consistency. The API of the lookup module should be changed to follow the structure of the [Google Knowledge Graph API](https://developers.google.com/knowledge-graph/).
+
+
+* **i18n Support** - The lookup currently is tweaked to work in English. The hard-coded language parameters should be refactored to be set using configuration files in order to implement the lookup services to be easily adapted to specific languages.
+
+* **API Documentation** - The third task is the development of the new modules (described in point 1 and 2) and the integration with the existing modules using the RESTful API Description Languages, preferably Swagger that is also known as OpenAPI Specification in order to automatically update the documentation for the code along with the versions.
+
 
 ## Task Plan 
 ### New Tool
@@ -42,8 +52,38 @@ Implement the i18n for the lookup code.
 
 
 [DBpedia Improvements] (https://github.com/dbpedia/lookup/tree/V2_improvements)
-## Weekly Updates
-> This section will be updated weekly every Friday by 12:00 pm (CET). 
+
+# Tasks Completed
+
+## Dbpedia Lookup
+All the above mentioned tasks have been implemented for the lookup code. Currently the new version for ß-testing of lookup is up and running [here](http://titan.informatik.uni-leipzig.de:11001/api/search/KeywordSearch?QueryClass=person&QueryString=Berlin&Language=en).
+
+Instructions to set up the Lookup locally as well as the Query Description can be found [here](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md).
+
+A sample query may look like 
+
+    http://titan.informatik.uni-leipzig.de:11001/api/search/KeywordSearch?QueryClass=person&QueryString=Berlin&Language=en
+
+The following tasks were accomplished for the lookup code:
+
+1. The output of the results can be obtained in the similar format like Google Knowledge Graph by putting the following header.
+     
+     `curl -H "Accept: application/json+ld" "http://titan.informatik.uni-leipzig.de:11001/api/search/KeywordSearch?QueryClass=person&QueryString=Berlin&Language=en"`
+
+1. The documentation is now maintained through _**swagger.yaml**_ file. Once updated this file automatically generates a static html pages. The file can be copied and viewed on the [Swagger editor](http://editor.swagger.io/#/) giving the details of every module of the code for a better understanding for the developers. 
+
+1. The i18n has now been implemented for three [languages](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#available-languages) . Further more languages can be added following the [instructions](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#rebuilding-the-index).
+
+1.  The setting up of DBpedia can now be achieved through Docker making it easier for the non-developers to set up the project. The instructions for the same can be found [here](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#1-using-docker).
+
+
+## New Tool
+1. The **_Phase 1_** of the new tool was completed i.e., the new tool can query and get data from a sparql endpoint for classes, instances and properties and can generate dynamic indexes along with answering the query.
+1. Google KG like output was achieved for the new tool too. 
+
+
+## Weekly Updates 
+> The section describes the every week work completed in order to obtain the aforementioned results.
 
 ## Week 1: 10 May - 13 May, 2016
 1. Conducted an initial idea meeting with Axel and Tim. 
