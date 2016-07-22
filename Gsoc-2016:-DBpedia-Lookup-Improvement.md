@@ -72,7 +72,7 @@ The following tasks were accomplished for the lookup code:
 
 1. The documentation is now maintained through _**swagger.yaml**_ file. Once updated this file automatically generates a static html pages. The file can be copied and viewed on the [Swagger editor](http://editor.swagger.io/#/) giving the details of every module of the code for a better understanding for the developers. 
 
-1. The i18n has now been implemented for three [languages](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#available-languages) . Further more languages can be added following the [instructions](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#rebuilding-the-index).
+1. The i18n has now been implemented for three [languages](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#available-languages) . Further more languages can be added following the [instructions](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#rebuilding-the-index). The languages can be changed by changing the value of _Language_ parameter to  _"de/es/en"_ for German, Spanish and English respectively. 
 
 1.  The setting up of DBpedia can now be achieved through Docker making it easier for the non-developers to set up the project. The instructions for the same can be found [here](https://github.com/dbpedia/lookup/blob/V2_improvements/README.md#1-using-docker).
 
