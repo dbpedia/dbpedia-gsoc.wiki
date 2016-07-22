@@ -102,3 +102,10 @@ Implement the i18n for the lookup code.
 1. Cleaned up auto index and fixed KG API look alike.
 1. Started implementing generic endpoints feature for auto index
 1. Ran the indexer on server and waiting for results.
+
+## Week 11: 17 July -  22 July, 2016
+1. Generated Indexes on the server. 
+1. Tested and Cleaned the code for the i18n.
+1. Updated the ReadMe and the swagger files as per the latest code.
+1. Put the lookup code in the container and deployed on the Titan Server. 
+1. Participated in answering queries for Lookup project. 
