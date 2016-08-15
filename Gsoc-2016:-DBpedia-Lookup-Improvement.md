@@ -1,5 +1,5 @@
 # Gsoc 2016: DBpedia Lookup Improvement
-
+[Demo](http://titan.informatik.uni-leipzig.de:11001/api/search/KeywordSearch?QueryClass=person&QueryString=Berlin&Language=en)
 ## Project Description:
 The DBpedia Lookup is a web service that allows users to obtain various DBpedia URIs for a given label (keywords/anchor texts). The service provides two different types of search APIs, namely
 
